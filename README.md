@@ -1,5 +1,5 @@
 # Getting Started with the Vue File Manager Component
-A quick-start Vue project that shows how to get started with the Syncfusion Vue File Manager Component. Learn how to perform basic file operations like 
+A quick-start Vue project that shows how to get started with the Syncfusion [Vue File Manager](https://www.syncfusion.com/vue-components/vue-file-manager?utm_source=github&utm_medium=listing&utm_campaign=javascript-file-manager-github-samples) Component. Learn how to perform basic [file operations](https://ej2.syncfusion.com/vue/documentation/file-manager/file-operations?utm_source=github&utm_medium=listing&utm_campaign=javascript-file-manager-github-samples) like 
 - Create, 
 - Copy, 
 - Paste, 
