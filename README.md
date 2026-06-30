@@ -13,14 +13,14 @@ The Vue File Manager (File Explorer) is a graphical user interface component for
 
 It supports rendering flat JSON data objects, eliminating the need for HTTP client requests and back-end URL configuration. All file operations can be handled within the element through file action events. 
 
-The File Manager UI consists of a toolbar, navigation pane, and content pane through which the files or folders in the file system can be accessed and managed. The component’s entire layout can be customized with features like right-to-left alignment, enabling or disabling the toolbar and navigation pane, and switching between views. [Read More...](https://www.syncfusion.com/vue-components/vue-file-manager)
+The File Manager UI consists of a toolbar, navigation pane, and content pane through which the files or folders in the file system can be accessed and managed. The component’s entire layout can be customized with features like right-to-left alignment, enabling or disabling the toolbar and navigation pane, and switching between views. [Read More...](https://www.syncfusion.com/vue-components/vue-file-manager?utm_source=github&utm_medium=listing&utm_campaign=javascript-file-manager-github-samples)
 
-Documentation: https://ej2.syncfusion.com/vue/documentation/file-manager/vue-3-getting-started
+Documentation: https://ej2.syncfusion.com/vue/documentation/file-manager/vue-3-getting-started?utm_source=github&utm_medium=listing&utm_campaign=javascript-file-manager-github-samples
 
-Demo: https://ej2.syncfusion.com/vue/demos/#/bootstrap5/file-manager/overview.html
+Demo: https://ej2.syncfusion.com/vue/demos/?utm_source=github&utm_medium=listing&utm_campaign=javascript-file-manager-github-samples#/bootstrap5/file-manager/overview.html
 
 ## Project prerequisites
-Make sure that you have the compatible versions of [Visual Studio Code](https://code.visualstudio.com/download ), [Vue](https://cli.vuejs.org/guide/installation.html), and  [NodeJS](https://nodejs.org/en/download) or a later version on your machine before starting to work on this project.
+Make sure that you have the compatible versions of [Visual Studio Code](https://code.visualstudio.com/download?_exp_download=d53503e735), [Vue](https://cli.vuejs.org/guide/installation.html?utm_source=github&utm_medium=listing&utm_campaign=javascript-file-manager-github-samples), and  [NodeJS](https://nodejs.org/en/download?utm_source=github&utm_medium=listing&utm_campaign=javascript-file-manager-github-samples) or a later version on your machine before starting to work on this project.
 
 ## How to run this application
 To run this application, you must first clone the 
