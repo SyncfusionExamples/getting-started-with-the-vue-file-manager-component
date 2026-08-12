@@ -7,7 +7,7 @@
   const filemanager = [DetailsView, NavigationPane, Toolbar];
   provide('filemanager', filemanager);
   
-  const baseUrl = "https://ej2-aspcore-service.azurewebsites.net/";
+  const baseUrl = "https://physical-service.syncfusion.com/";
   // Ajax settings for FileManager
   const ajaxSettings = {
     url: baseUrl + `api/FileManager/FileOperations`,
